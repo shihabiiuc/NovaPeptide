@@ -1,5 +1,5 @@
-import { useRef } from 'react';
-import { motion, useInView } from 'motion/react';
+import { useRef } from "react";
+import { motion, useInView } from "motion/react";
 
 interface Stat {
   value: string;
@@ -8,15 +8,15 @@ interface Stat {
 }
 
 const stats: Stat[] = [
-  { value: '500', label: 'Global Clients', suffix: '+' },
-  { value: '50', label: 'Million Units Shipped', suffix: 'M+' },
-  { value: '99.9', label: 'On-Time Delivery', suffix: '%' },
-  { value: '15', label: 'Facilities Worldwide', suffix: '+' },
+  { value: "25", label: "Years of Research", suffix: "+" },
+  { value: "150", label: "Research Peptides", suffix: "M+" },
+  { value: "99.8", label: "Purity Standard", suffix: "%" },
+  { value: "60", label: "Countries Served", suffix: "+" },
 ];
 
 export default function AnimatedStats() {
   const ref = useRef<HTMLDivElement>(null);
-  const isInView = useInView(ref, { once: true, margin: '-100px' });
+  const isInView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
     <div ref={ref} className="grid grid-cols-2 lg:grid-cols-4 gap-8">
@@ -31,10 +31,15 @@ export default function AnimatedStats() {
           <motion.div
             initial={{ scale: 0 }}
             animate={isInView ? { scale: 1 } : { scale: 1 }}
-            transition={{ duration: 0.5, delay: index * 0.1 + 0.2, type: 'spring' }}
+            transition={{
+              duration: 0.5,
+              delay: index * 0.1 + 0.2,
+              type: "spring",
+            }}
             className="text-4xl lg:text-5xl font-bold text-white mb-2"
           >
-            {stat.value}{stat.suffix}
+            {stat.value}
+            {stat.suffix}
           </motion.div>
           <div className="text-sm text-slate-300 font-medium">{stat.label}</div>
         </motion.div>
@@ -42,4 +47,3 @@ export default function AnimatedStats() {
     </div>
   );
 }
-

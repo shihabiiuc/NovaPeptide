@@ -1,13 +1,17 @@
 ---
-import { Image } from 'astro:assets';
-import AnimatedStats from '../react/AnimatedStats';
-import logisticsNetworkImg from '@assets/photo-1578575437130-527eed3abbec.jpg';
+import { Image } from "astro:assets";
+import AnimatedStats from "../react/AnimatedStats";
+import logisticsNetworkImg from "@assets/adam-bezer-yhQImeP1c9s-unsplash.jpg";
+import incepta from "@assets/logo-cloud/incepta.png";
+import skf from "@assets/logo-cloud/skf.png";
+import beximco from "@assets/logo-cloud/beximco.png";
+import square from "@assets/logo-cloud/square.png";
 ---
 
 <section class="relative py-24 overflow-hidden">
   <!-- Background -->
   <div class="absolute inset-0">
-    <Image 
+    <Image
       src={logisticsNetworkImg}
       alt="Global logistics network"
       class="w-full h-full object-cover"
@@ -20,14 +24,21 @@ import logisticsNetworkImg from '@assets/photo-1578575437130-527eed3abbec.jpg';
   <!-- Content -->
   <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
     <div class="text-center mb-16">
-      <div class="inline-block px-4 py-2 mb-4 bg-white/10 backdrop-blur-sm text-white text-sm font-semibold rounded-full">
-        Performance Metrics
+      <div
+        class="inline-block px-4 py-2 mb-4 bg-white/10 backdrop-blur-sm text-white text-sm font-semibold rounded-full"
+      >
+        Why Choose NovaPeptide Research
       </div>
       <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">
-        Trusted by <span class="text-transparent bg-clip-text bg-linear-to-r from-blue-400 to-teal-400">Industry Leaders</span>
+        Committed to Quality, Innovation & Scientific <span
+          class="text-transparent bg-clip-text bg-linear-to-r from-blue-400 to-teal-400"
+          >Excellence</span
+        >
       </h2>
       <p class="text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed">
-        Delivering measurable results and operational excellence across every metric that matters to your business.
+        Every stage of our research and manufacturing process is guided by
+        rigorous quality standards, advanced laboratory technologies, and a
+        commitment to supporting the global scientific community.
       </p>
     </div>
 
@@ -35,33 +46,66 @@ import logisticsNetworkImg from '@assets/photo-1578575437130-527eed3abbec.jpg';
 
     <!-- Trusted By Section -->
     <div class="mt-20">
-      <p class="text-center text-slate-400 text-sm font-semibold uppercase tracking-wider mb-8">
+      <p
+        class="text-center text-slate-400 text-sm font-semibold uppercase tracking-wider mb-8"
+      >
         Trusted by Fortune 500 Companies
       </p>
       <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
         {/* Client logos placeholder */}
         <div class="flex items-center justify-center group">
-          <div class="w-36 h-20 bg-white/5 hover:bg-white/10 backdrop-blur-sm rounded-lg flex items-center justify-center text-white/40 group-hover:text-white/60 font-semibold transition-all border border-white/10 hover:border-white/20">
-            CLIENT
+          <div
+            class="w-36 h-20 bg-white/5 hover:bg-white/10 backdrop-blur-sm rounded-lg flex items-center justify-center text-white/40 group-hover:text-white/60 font-semibold transition-all border border-white/10 hover:border-white/20"
+          >
+            <Image
+              src={incepta}
+              alt="Client"
+              class="max-w-full max-h-full object-contain"
+              width={772}
+              height={375}
+            />
           </div>
         </div>
         <div class="flex items-center justify-center group">
-          <div class="w-36 h-20 bg-white/5 hover:bg-white/10 backdrop-blur-sm rounded-lg flex items-center justify-center text-white/40 group-hover:text-white/60 font-semibold transition-all border border-white/10 hover:border-white/20">
-            CLIENT
+          <div
+            class="w-36 h-20 bg-white/5 hover:bg-white/10 backdrop-blur-sm rounded-lg flex items-center justify-center text-white/40 group-hover:text-white/60 font-semibold transition-all border border-white/10 hover:border-white/20"
+          >
+            <Image
+              src={skf}
+              alt="Client"
+              class="max-w-full max-h-full object-contain"
+              width={1280}
+              height={429}
+            />
           </div>
         </div>
         <div class="flex items-center justify-center group">
-          <div class="w-36 h-20 bg-white/5 hover:bg-white/10 backdrop-blur-sm rounded-lg flex items-center justify-center text-white/40 group-hover:text-white/60 font-semibold transition-all border border-white/10 hover:border-white/20">
-            CLIENT
+          <div
+            class="w-36 h-20 bg-white/5 hover:bg-white/10 backdrop-blur-sm rounded-lg flex items-center justify-center text-white/40 group-hover:text-white/60 font-semibold transition-all border border-white/10 hover:border-white/20"
+          >
+            <Image
+              src={beximco}
+              alt="Client"
+              class="max-w-full max-h-full object-contain"
+              width={3840}
+              height={877}
+            />
           </div>
         </div>
         <div class="flex items-center justify-center group">
-          <div class="w-36 h-20 bg-white/5 hover:bg-white/10 backdrop-blur-sm rounded-lg flex items-center justify-center text-white/40 group-hover:text-white/60 font-semibold transition-all border border-white/10 hover:border-white/20">
-            CLIENT
+          <div
+            class="w-36 h-20 bg-white/5 hover:bg-white/10 backdrop-blur-sm rounded-lg flex items-center justify-center text-white/40 group-hover:text-white/60 font-semibold transition-all border border-white/10 hover:border-white/20"
+          >
+            <Image
+              src={square}
+              alt="Client"
+              class="max-w-full max-h-full object-contain"
+              width={2976}
+              height={1096}
+            />
           </div>
         </div>
       </div>
     </div>
   </div>
 </section>
-

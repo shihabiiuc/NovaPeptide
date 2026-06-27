@@ -1,209 +1,302 @@
-# AstroFlow - Logistics & Manufacturing Website Template
+# NovaPeptide Research - Astro.js Peptide & Biotechnology Website Template
 
-A modern, professional Astro.js template for logistics, manufacturing, and supply chain companies. Built with React, Tailwind CSS, and TypeScript.
+A premium Astro.js website template designed for peptide manufacturers, biotechnology companies, pharmaceutical research organizations, laboratory equipment suppliers, and scientific research institutions.
+
+Built with Astro, React, Tailwind CSS, and TypeScript, NovaPeptide Research delivers a modern, high-performance experience with a clean scientific design focused on innovation, precision, and trust.
 
 ![Astro](https://img.shields.io/badge/Astro-5.16.0-FF5D01?logo=astro&logoColor=white)
 ![React](https://img.shields.io/badge/React-19.2.0-61DAFB?logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.1.17-38B2AC?logo=tailwind-css&logoColor=white)
 
-## 🖼️ Preview
+---
 
-### Website Screenshot
-<img alt="AstroFlow Website Preview" src="./public/AstroFlow - Astrojs Logistics & Manufacturing Website Template.png" />
+# 🖼️ Preview
 
-### Performance & Speed
-<img alt="Performance Metrics" src="./public/speed-metrics.png" />
+### Website Preview
 
-## ✨ Features
+<img alt="NovaPeptide Research Website" src="./public/novapeptide-preview.png" />
 
-- 🚀 **Built with Astro** - Fast, modern static site generation
-- ⚛️ **React Components** - Interactive components with React
-- 🎨 **Tailwind CSS 4** - Modern utility-first styling
-- 📱 **Fully Responsive** - Mobile-first design
-- ♿ **Accessible** - Built with accessibility in mind
-- 🎯 **SEO Optimized** - Meta tags and semantic HTML
-- 🎭 **Smooth Animations** - Powered by Motion library
-- 🎨 **Modern UI** - Beautiful gradient designs and components
+---
 
-## 📦 Pages Included
+# 💼 Need a Custom Peptide or Biotechnology Website?
 
-- **Home** - Hero section, features, stats, testimonials
-- **Capabilities** - Service offerings showcase
-- **Use Cases** - Industry-specific solutions
-- **Facilities** - Location and facility information
-- **Request Quote (RFQ)** - Contact form for quotes
-- **Documentation** - Resources and guides
+Are you looking for a modern, fast, and professionally designed website for your peptide, biotechnology, pharmaceutical, laboratory, or life sciences business?
 
-## 🚀 Quick Start
+I specialize in building premium Astro.js websites that are responsive, SEO-friendly, and optimized for performance.
 
-### Prerequisites
+## 🎥 Watch My Introduction
 
-- Node.js 18+ and npm
+[![Watch the Video](./public/video-thumbnail.png)](https://vimeo.com/1203242775)
 
-### Installation
+## 👉 **[Contact me on Fiverr - Peptide Website Gig](https://www.fiverr.com/s/Zm882PR)**
 
-1. Clone this repository:
+# ✨ Features
+
+- 🚀 Built with Astro 5
+- ⚛️ Interactive React Components
+- 🎨 Tailwind CSS 4
+- 📱 Fully Responsive Layout
+- ⚡ Lightning-Fast Performance
+- ♿ Accessibility Friendly
+- 🔍 SEO Optimized
+- 🎭 Smooth Animations
+- 🧬 Modern Biotechnology Design
+- 📄 Scientific Documentation Pages
+- 🧪 Laboratory & Research Focused UI
+- 🎯 Clean Component Architecture
+- 🌙 Professional Dark Theme
+
+---
+
+# 📦 Included Pages
+
+- Home
+- Peptide Synthesizers
+- Research Peptides
+- Documentation
+- Laboratory Reagents
+- Symposium
+- About
+- Contact
+
+---
+
+# 🚀 Quick Start
+
+## Requirements
+
+- Node.js 18+
+- npm
+
+## Installation
+
+Clone the repository
+
 ```bash
-git clone https://github.com/yourusername/astroflow.git
-cd astroflow
+git clone https://github.com/yourusername/novapeptide.git
+
+cd novapeptide
 ```
 
-2. Install dependencies:
+Install dependencies
+
 ```bash
 npm install
 ```
 
-3. Start the development server:
+Run the development server
+
 ```bash
 npm run dev
 ```
 
-4. Open [http://localhost:4321](http://localhost:4321) in your browser
+Open
 
-## 📝 Configuration
+```
+http://localhost:4321
+```
 
-### Site Configuration
+---
 
-Update `src/config/site.ts` with your information:
+# ⚙️ Configuration
 
-```typescript
+Update the website configuration in:
+
+```
+src/config/site.ts
+```
+
+Example:
+
+```ts
 export const SITE = {
-  title: 'Your Company Name', // TODO: Replace with your company name
-  description: 'Your company description', // TODO: Update with your description
-  url: 'https://yourdomain.com', // TODO: Replace with your actual domain
-  author: 'Your Company Name', // TODO: Replace with your company name
+  title: "NovaPeptide Research",
+  description:
+    "Premium research peptides, peptide synthesizers, laboratory reagents and scientific solutions.",
+  url: "https://yourdomain.com",
+  author: "NovaPeptide Research",
 } as const;
 
 export const SOCIAL_LINKS = {
-  linkedin: 'https://linkedin.com/company/yourcompany', // TODO: Replace with your LinkedIn
-  twitter: 'https://twitter.com/yourcompany', // TODO: Replace with your Twitter
-  facebook: 'https://facebook.com/yourcompany', // TODO: Replace with your Facebook
+  linkedin: "",
+  facebook: "",
+  x: "",
 } as const;
 ```
 
-### Form Integration
+---
 
-The RFQ form (`src/components/react/RFQForm.tsx`) currently logs form data to the console. To integrate with a backend:
+# 📝 Contact Form
 
-1. **Option 1: Form Service** (Recommended for static sites)
-   - Use [Formspree](https://formspree.io/), [Netlify Forms](https://www.netlify.com/products/forms/), or similar
-   - Update the `handleSubmit` function in `RFQForm.tsx`
+The Contact page currently contains a frontend-only form.
 
-2. **Option 2: Custom API**
-   - Create an API endpoint
-   - Update the form submission handler
+You can integrate it with services such as:
 
-Example with Formspree:
-```typescript
-const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
-  e.preventDefault();
-  const formData = new FormData(e.currentTarget);
-  
-  const response = await fetch('https://formspree.io/f/YOUR_FORM_ID', {
-    method: 'POST',
-    body: formData,
-    headers: { 'Accept': 'application/json' }
-  });
-  
-  if (response.ok) {
-    // Show success message
-  }
-};
+- Formspree
+- Netlify Forms
+- Basin
+- Getform
+- Your own API
+
+Simply update the form submission handler inside the Contact form component.
+
+---
+
+# 🎨 Customization
+
+## Branding
+
+Replace
+
+- Logo
+- Favicon
+- Company Name
+- Contact Information
+
+inside
+
+```
+src/config/
 ```
 
-## 🛠️ Available Scripts
+---
 
-| Command                | Action                                           |
-| :--------------------- | :----------------------------------------------- |
-| `npm install`          | Installs dependencies                            |
-| `npm run dev`          | Starts local dev server at `localhost:4321`     |
-| `npm run build`        | Build your production site to `./dist/`         |
-| `npm run preview`      | Preview your build locally, before deploying     |
-| `npm run astro ...`    | Run CLI commands like `astro add`, `astro check` |
+## Images
 
-## 📁 Project Structure
+Replace placeholder images located in
+
+```
+src/assets/
+```
+
+with your own:
+
+- Laboratory photos
+- Scientists
+- Research facilities
+- Equipment
+- Products
+
+---
+
+## Navigation
+
+Edit
+
+```
+src/config/navigation.ts
+```
+
+Example
+
+```ts
+export const NAVIGATION = [
+  { name: "Home", href: "/" },
+  { name: "Peptide Synthesizers", href: "/peptide-synthesizers" },
+  { name: "Peptides", href: "/peptides" },
+  { name: "Reagents", href: "/reagents" },
+  { name: "Documentation", href: "/documentation" },
+  { name: "Symposium", href: "/symposium" },
+  { name: "About", href: "/about" },
+  { name: "Contact", href: "/contact" },
+];
+```
+
+---
+
+# 📁 Project Structure
 
 ```
 /
 ├── public/
-│   └── favicon.svg
+│
 ├── src/
-│   ├── assets/          # Images and static assets
-│   ├── components/      # Reusable components
-│   │   ├── home/        # Home page components
-│   │   ├── react/       # React interactive components
-│   │   └── ui/          # UI components
-│   ├── config/          # Configuration files
-│   ├── layouts/         # Page layouts
-│   ├── pages/           # Astro pages (routes)
-│   ├── styles/          # Global styles
-│   └── utils/           # Utility functions
-├── astro.config.mjs     # Astro configuration
+│   ├── assets/
+│   ├── components/
+│   │   ├── home/
+│   │   ├── react/
+│   │   └── ui/
+│   │
+│   ├── config/
+│   ├── layouts/
+│   ├── pages/
+│   ├── styles/
+│   └── utils/
+│
+├── astro.config.mjs
 ├── package.json
 └── tsconfig.json
 ```
 
-## 🎨 Customization
+---
 
-### Colors
+# 🛠 Available Scripts
 
-The template uses Tailwind CSS. Customize colors in `src/styles/global.css` or update Tailwind config.
+| Command         | Description              |
+| --------------- | ------------------------ |
+| npm install     | Install dependencies     |
+| npm run dev     | Start development server |
+| npm run build   | Build production files   |
+| npm run preview | Preview production build |
+| npm run astro   | Run Astro CLI            |
 
-### Images
+---
 
-Replace placeholder images in `src/assets/` with your own. The template includes stock photos as placeholders.
+# 🚀 Deployment
 
-### Content
-
-- Update text content in component files
-- Modify navigation in `src/config/site.ts`
-- Update facility information in `src/pages/facilities.astro`
-- Customize testimonials in `src/components/home/Testimonials.astro`
-
-## 🚢 Deployment
-
-### Build for Production
+Build the project
 
 ```bash
 npm run build
 ```
 
-This creates a `dist/` folder with your static site.
+The production files will be generated inside
 
-### Deploy to Vercel
+```
+dist/
+```
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yourusername/astroflow)
+Deploy to any static hosting provider including
 
-### Deploy to Netlify
-
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/yourusername/astroflow)
-
-### Other Platforms
-
-The `dist/` folder can be deployed to any static hosting service:
-- GitHub Pages
+- Vercel
+- Netlify
 - Cloudflare Pages
-- AWS S3 + CloudFront
-- Any static hosting provider
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/yourusername/astroflow/issues).
-
-## ⭐ Show Your Support
-
-If you find this template useful, please give it a star on GitHub!
-
-## 📧 Support
-
-For questions or support, please open an issue on GitHub.
+- GitHub Pages
+- AWS S3
+- DigitalOcean App Platform
 
 ---
 
-Built with ❤️ using [Astro](https://astro.build)
+# 🧬 Suitable For
+
+NovaPeptide Research can be adapted for:
+
+- Peptide Manufacturers
+- Biotechnology Companies
+- Pharmaceutical Research
+- Laboratory Equipment Suppliers
+- CROs
+- Chemical Suppliers
+- Medical Research Organizations
+- Scientific Institutions
+- Research Laboratories
+- Life Sciences Companies
+
+---
+
+# 📄 Disclaimer
+
+NovaPeptide Research is a fictional demonstration website created as a design and development template.
+
+Any company names, testimonials, statistics, products, or scientific content included in the demo are provided solely for illustrative purposes and should be replaced before production use.
+
+---
+
+# 📜 License
+
+Released under the MIT License.
+
+---
+
+Built with ❤️ using Astro, React & Tailwind CSS.
