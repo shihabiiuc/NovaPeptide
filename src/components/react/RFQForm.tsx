@@ -1,25 +1,47 @@
-import * as Label from '@radix-ui/react-label';
-import * as Checkbox from '@radix-ui/react-checkbox';
-import { Check, User, Building2, Briefcase, Warehouse, Factory, Truck, Network, Wrench, Cpu, Calendar, Package } from 'lucide-react';
+import * as Label from "@radix-ui/react-label";
+import * as Checkbox from "@radix-ui/react-checkbox";
+import {
+  Check,
+  User,
+  Building2,
+  Briefcase,
+  Warehouse,
+  Factory,
+  Truck,
+  Network,
+  Wrench,
+  Cpu,
+  Calendar,
+  Package,
+} from "lucide-react";
 
 export default function RFQForm() {
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    
     const form = e.currentTarget;
     const formData = new FormData(form);
-    const data = Object.fromEntries(formData.entries());
-    
-    // In a real application, you would send this to your backend
-    console.log('Form submitted:', data);
-    
-    // Show success message
-    alert('Thank you for your request! We will contact you within 24 hours.');
-    form.reset();
+
+    const response = await fetch("https://formspree.io/f/mqevlgwq", {
+      method: "POST",
+      body: formData,
+      headers: { Accept: "application/json" },
+    });
+
+    if (response.ok) {
+      alert("Thank you for your request! We will contact you within 24 hours.");
+      form.reset();
+    } else {
+      alert("Something went wrong. Please try again or contact us directly.");
+    }
   };
 
   return (
-    <form className="space-y-6" id="rfq-form" onSubmit={handleSubmit} name="rfq-form">
+    <form
+      className="space-y-6"
+      id="rfq-form"
+      onSubmit={handleSubmit}
+      name="rfq-form"
+    >
       {/* Contact Information */}
       <div>
         <div className="flex items-center mb-6">
@@ -163,12 +185,36 @@ export default function RFQForm() {
             </Label.Root>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {[
-                { id: 'warehousing', label: 'Warehousing & Storage', icon: Warehouse },
-                { id: 'manufacturing', label: 'Manufacturing Services', icon: Factory },
-                { id: 'transportation', label: 'Transportation & Distribution', icon: Truck },
-                { id: 'supply-chain', label: 'Supply Chain Management', icon: Network },
-                { id: 'value-added', label: 'Value-Added Services', icon: Wrench },
-                { id: 'technology', label: 'Technology Integration', icon: Cpu },
+                {
+                  id: "warehousing",
+                  label: "Warehousing & Storage",
+                  icon: Warehouse,
+                },
+                {
+                  id: "manufacturing",
+                  label: "Manufacturing Services",
+                  icon: Factory,
+                },
+                {
+                  id: "transportation",
+                  label: "Transportation & Distribution",
+                  icon: Truck,
+                },
+                {
+                  id: "supply-chain",
+                  label: "Supply Chain Management",
+                  icon: Network,
+                },
+                {
+                  id: "value-added",
+                  label: "Value-Added Services",
+                  icon: Wrench,
+                },
+                {
+                  id: "technology",
+                  label: "Technology Integration",
+                  icon: Cpu,
+                },
               ].map((service) => {
                 const IconComponent = service.icon;
                 return (
@@ -274,8 +320,18 @@ export default function RFQForm() {
           className="w-full bg-linear-to-r from-blue-600 to-teal-600 text-white px-8 py-4 rounded-lg font-semibold text-lg shadow-lg hover:from-blue-700 hover:to-teal-700 transition-all duration-200 hover:shadow-xl active:scale-95 flex items-center justify-center space-x-2"
         >
           <span>Submit Request</span>
-          <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
+          <svg
+            className="w-5 h-5"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              strokeWidth={2}
+              d="M13 7l5 5m0 0l-5 5m5-5H6"
+            />
           </svg>
         </button>
         <p className="text-sm text-gray-500 text-center mt-4">
@@ -286,4 +342,3 @@ export default function RFQForm() {
     </form>
   );
 }
-

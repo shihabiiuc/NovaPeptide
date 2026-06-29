@@ -3,7 +3,7 @@ export const SITE = {
   title: "NovaPeptide Research",
   description:
     "NovaPeptide Research provides high-quality research peptides, analytical documentation, and laboratory-focused solutions designed to support scientific research and innovation.",
-  url: "https://yourdomain.com",
+  url: "https://novapep.netlify.app",
   author: "NovaPeptide",
 } as const;
 
