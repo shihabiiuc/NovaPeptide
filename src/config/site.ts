@@ -12,8 +12,8 @@ export const NAVIGATION = [
   { name: "Peptide Synthesizers", href: "/peptide-synthesizers" },
   { name: "Peptides", href: "/peptides" },
   { name: "Documentation", href: "/documentation" },
-  { name: "Reagents", href: "#" },
-  { name: "Symposium", href: "#" },
+  { name: "Reagents", href: "/reagents" },
+  { name: "Symposium", href: "/symposium" },
   { name: "About", href: "/about" },
   { name: "Contact", href: "/contact" },
 ] as const;

@@ -1,0 +1,401 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Section from "../components/ui/Section.astro";
+import Card from "../components/ui/Card.astro";
+import Button from "../components/ui/Button.astro";
+import { Image } from "astro:assets";
+import FacilityStats from "../components/react/FacilityStats";
+
+import ctaBgImg from "@assets/pexels-n-voitkevich-8830478.jpg";
+
+import northAmericanHubImg from "@assets/pexels-ivan-s-9628817.jpg";
+import westCoastDistributionImg from "@assets/pexels-yurashkoda-10514991.jpg";
+import eastCoastOperationsImg from "@assets/pexels-mikhail-nilov-9243563.jpg";
+import southernManufacturingCenterImg from "@assets/pexels-karola-g-8540819.jpg";
+import midwestColdStorageImg from "@assets/pexels-karola-g-6627667.jpg";
+import southeastDistributionImg from "@assets/pexels-artempodrez-8533027.jpg";
+import image1 from "@assets/pexels-kleison-leopoldino-219870943-32769363.jpg";
+import image2 from "@assets/pexels-jonathanborba-15688021.jpg";
+import image3 from "@assets/pexels-ivan-s-9629679.jpg";
+import image4 from "@assets/pexels-thisisengineering-19895784.jpg";
+import image5 from "@assets/pexels-karola-g-6627687.jpg";
+import image6 from "@assets/pexels-ivan-s-9629662.jpg";
+import image7 from "@assets/pexels-thirdman-8940355.jpg";
+import image8 from "@assets/pexels-jess-vide-9259979.jpg";
+import image9 from "@assets/pexels-yurashkoda-10514834.jpg";
+import image10 from "@assets/pexels-tima-miroshnichenko-9574341.jpg";
+---
+
+<BaseLayout title="Peptide Synthesis Reagents - NovaPeptide">
+  <!-- Hero Section -->
+  <section
+    class="relative h-[70vh] min-h-[500px] flex items-center overflow-hidden"
+  >
+    <div class="absolute inset-0">
+      <Image
+        src={ctaBgImg}
+        alt="NovaPeptide synthesis laboratory"
+        class="w-full h-full object-cover"
+      />
+      <div
+        class="absolute inset-0 bg-linear-to-r from-slate-900/95 via-slate-900/80 to-slate-900/50"
+      >
+      </div>
+    </div>
+
+    <div class="container mx-auto relative z-10 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-4xl mx-auto text-center">
+        <div
+          class="inline-flex items-center px-4 py-2 mb-6 bg-linear-to-r from-blue-600 to-teal-600 text-white text-sm font-semibold rounded-full shadow-lg"
+        >
+          <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+            <path
+              fill-rule="evenodd"
+              d="M7 2a1 1 0 00-.707 1.707L7 4.414v3.758a1 1 0 01-.293.707l-4 4C.817 14.769 2.156 18 4.828 18h10.343c2.673 0 4.012-3.231 2.122-5.121l-4-4A1 1 0 0113 8.172V4.414l.707-.707A1 1 0 0013 2H7zm2 6.172V4h2v4.172a3 3 0 00.879 2.12l1.027 1.028a4 4 0 00-2.171.102l-.47.156a4 4 0 01-2.53 0l-.563-.187a1.993 1.993 0 00-.114-.035l1.063-1.063A3 3 0 009 8.172z"
+              clip-rule="evenodd"></path>
+          </svg>
+          Synthesis Reagents
+        </div>
+
+        <h1
+          class="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight"
+        >
+          Premium Reagents for <span
+            class="text-transparent bg-clip-text bg-linear-to-r from-blue-400 via-teal-400 to-blue-400"
+            >Reliable Synthesis</span
+          >
+        </h1>
+
+        <p
+          class="text-xl md:text-2xl text-slate-200 mb-10 max-w-3xl mx-auto leading-relaxed"
+        >
+          A comprehensive portfolio of peptide synthesis reagents — engineered
+          for consistent performance, high purity, and dependable results at
+          every stage.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <Button
+            href="/rfq"
+            size="lg"
+            class="bg-blue-600! hover:bg-blue-700! text-white! shadow-2xl!"
+          >
+            Request a Quote
+          </Button>
+          <Button
+            href="/contact"
+            size="lg"
+            variant="outline"
+            class="border-2! border-white! text-white! hover:bg-white/10! shadow-2xl!"
+          >
+            Contact Technical Team
+          </Button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro Section -->
+  <Section background="white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p class="text-lg md:text-xl text-slate-600 leading-relaxed mb-6">
+        NovaPeptide supplies a comprehensive portfolio of peptide synthesis
+        reagents designed to support researchers, biotechnology companies, and
+        pharmaceutical laboratories. Our products are carefully selected to
+        deliver consistent performance, high purity, and dependable results
+        across every stage of peptide synthesis.
+      </p>
+      <p class="text-lg md:text-xl text-slate-600 leading-relaxed">
+        Whether you're developing standard peptide sequences or tackling
+        structurally complex molecules, our reagent portfolio provides the
+        quality and reliability required for successful research and
+        manufacturing.
+      </p>
+    </div>
+  </Section>
+
+  <!-- Product Categories Section -->
+  <Section background="gray">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <span
+          class="inline-block px-3 py-1 mb-4 bg-blue-100 text-blue-700 text-sm font-semibold rounded-full tracking-wide uppercase"
+          >Portfolio</span
+        >
+        <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+          Product Categories
+        </h2>
+        <p class="text-slate-500 max-w-2xl mx-auto text-lg">
+          Our reagent portfolio spans the full range of peptide synthesis
+          building blocks and specialty compounds.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        {
+          [
+            { name: "Fmoc-Protected Amino Acids", img: northAmericanHubImg },
+            {
+              name: "Boc-Protected Amino Acids",
+              img: westCoastDistributionImg,
+            },
+            { name: "D-Amino Acids", img: eastCoastOperationsImg },
+            {
+              name: "Non-Standard Amino Acids",
+              img: southernManufacturingCenterImg,
+            },
+            { name: "Coupling Reagents", img: midwestColdStorageImg },
+            { name: "Solid Phase Resins", img: southeastDistributionImg },
+            { name: "Cleavage Reagents", img: image1 },
+            { name: "Solvents & Buffers", img: image3 },
+            { name: "PEG Derivatives", img: image5 },
+            {
+              name: "Fluorescent Labeling Reagents",
+              img: image7,
+            },
+            {
+              name: "Click Chemistry Building Blocks",
+              img: image9,
+            },
+            { name: "Cyclization Reagents", img: image10 },
+            { name: "Linkers & Spacers", img: image2 },
+            { name: "N-Methyl Amino Acids", img: image4 },
+            { name: "Glyco Amino Acids", img: image6 },
+            {
+              name: "Phosphorylated Amino Acids",
+              img: image8,
+            },
+          ].map((category) => (
+            <div class="relative group overflow-hidden rounded-xl shadow-sm hover:shadow-lg transition-shadow duration-300 cursor-pointer">
+              <div class="relative h-36 overflow-hidden">
+                <Image
+                  src={category.img}
+                  alt={category.name}
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div class="absolute inset-0 bg-linear-to-t from-slate-900/80 via-slate-900/30 to-transparent" />
+              </div>
+              <div class="absolute bottom-0 left-0 right-0 p-4">
+                <p class="text-white text-sm font-semibold leading-snug">
+                  {category.name}
+                </p>
+              </div>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </Section>
+
+  <!-- Why Choose Section -->
+  <Section background="white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <span
+          class="inline-block px-3 py-1 mb-4 bg-teal-100 text-teal-700 text-sm font-semibold rounded-full tracking-wide uppercase"
+          >Why NovaPeptide</span
+        >
+        <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+          Why Choose NovaPeptide Reagents?
+        </h2>
+        <p class="text-slate-500 max-w-2xl mx-auto text-lg">
+          Every reagent is sourced and manufactured to support reproducible
+          peptide synthesis workflows while maintaining strict quality
+          standards.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        {
+          [
+            {
+              icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>`,
+              title: "High Purity",
+              desc: "Our reagents are manufactured to meet demanding research and production requirements.",
+            },
+            {
+              icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>`,
+              title: "Consistent Performance",
+              desc: "Designed to provide reliable results from laboratory research to large-scale peptide manufacturing.",
+            },
+            {
+              icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 10h16M4 14h10"/>`,
+              title: "Broad Product Selection",
+              desc: "A comprehensive range of peptide synthesis building blocks and specialty reagents for diverse applications.",
+            },
+            {
+              icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/>`,
+              title: "Quality Assurance",
+              desc: "Each product undergoes rigorous quality verification before shipment to ensure dependable performance.",
+            },
+          ].map((item) => (
+            <div class="flex flex-col items-center text-center p-6 rounded-2xl border border-slate-100 hover:border-blue-100 hover:shadow-md transition-all duration-300">
+              <div class="w-14 h-14 flex items-center justify-center rounded-full bg-linear-to-br from-blue-100 to-teal-100 mb-5">
+                <svg
+                  class="w-7 h-7 text-blue-600"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  set:html={item.icon}
+                />
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 mb-2">
+                {item.title}
+              </h3>
+              <p class="text-slate-500 text-sm leading-relaxed">{item.desc}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </Section>
+
+  <!-- Stats -->
+  <Section background="gray">
+    <FacilityStats client:load />
+  </Section>
+
+  <!-- Applications Section -->
+  <Section background="white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <!-- Image collage -->
+        <div class="grid grid-cols-2 gap-4">
+          <Image
+            src={southernManufacturingCenterImg}
+            alt="Drug discovery research"
+            class="rounded-2xl w-full h-48 object-cover shadow-md"
+          />
+          <Image
+            src={midwestColdStorageImg}
+            alt="Cold storage facility"
+            class="rounded-2xl w-full h-48 object-cover shadow-md mt-6"
+          />
+          <Image
+            src={eastCoastOperationsImg}
+            alt="East coast operations"
+            class="rounded-2xl w-full h-48 object-cover shadow-md"
+          />
+          <Image
+            src={southeastDistributionImg}
+            alt="Southeast distribution"
+            class="rounded-2xl w-full h-48 object-cover shadow-md mt-6"
+          />
+        </div>
+
+        <!-- Content -->
+        <div>
+          <span
+            class="inline-block px-3 py-1 mb-4 bg-blue-100 text-blue-700 text-sm font-semibold rounded-full tracking-wide uppercase"
+            >Applications</span
+          >
+          <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+            Trusted Across Scientific Disciplines
+          </h2>
+          <p class="text-slate-500 mb-8 leading-relaxed">
+            NovaPeptide reagents are trusted for a wide variety of scientific
+            applications, from discovery research through to clinical
+            manufacturing.
+          </p>
+          <ul class="space-y-3">
+            {
+              [
+                "Solid Phase Peptide Synthesis (SPPS)",
+                "Custom Peptide Manufacturing",
+                "Drug Discovery Research",
+                "Protein Engineering",
+                "Proteomics",
+                "Diagnostic Development",
+                "Antibody Research",
+                "Academic & Industrial Research",
+              ].map((app) => (
+                <li class="flex items-center gap-3 text-slate-700">
+                  <span class="w-5 h-5 flex-shrink-0 rounded-full bg-teal-100 flex items-center justify-center">
+                    <svg
+                      class="w-3 h-3 text-teal-600"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="3"
+                        d="M5 13l4 4L19 7"
+                      />
+                    </svg>
+                  </span>
+                  {app}
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+      </div>
+    </div>
+  </Section>
+
+  <!-- Technical Support CTA -->
+  <section class="relative py-32 overflow-hidden">
+    <div class="absolute inset-0">
+      <Image
+        src={ctaBgImg}
+        alt="Laboratory support"
+        class="w-full h-full object-cover"
+        width={2070}
+        height={1380}
+      />
+      <div
+        class="absolute inset-0 bg-linear-to-r from-blue-900/95 to-teal-900/95"
+      >
+      </div>
+    </div>
+
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="max-w-4xl mx-auto text-center text-white">
+        <div
+          class="inline-block px-4 py-2 mb-6 bg-white/10 backdrop-blur-sm text-white text-sm font-semibold rounded-full"
+        >
+          Technical Support
+        </div>
+        <h2
+          class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight"
+        >
+          Need Help Selecting the <span
+            class="text-transparent bg-clip-text bg-linear-to-r from-blue-400 to-teal-400"
+            >Right Reagent?</span
+          >
+        </h2>
+        <p
+          class="text-xl md:text-2xl text-slate-200 mb-4 max-w-2xl mx-auto leading-relaxed"
+        >
+          Selecting the right reagent is essential for optimal synthesis
+          efficiency and peptide quality.
+        </p>
+        <p class="text-lg text-slate-300 mb-12 max-w-2xl mx-auto">
+          Our technical specialists can help you choose suitable amino acid
+          derivatives, coupling reagents, resins, and specialty building blocks
+          for your specific project.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-6 justify-center">
+          <Button
+            href="/contact"
+            size="lg"
+            class="bg-blue-600! hover:bg-blue-700! text-white! shadow-2xl!"
+          >
+            Contact Technical Team
+          </Button>
+          <Button
+            href="/documentation"
+            size="lg"
+            variant="outline"
+            class="border-2! border-white! text-white! hover:bg-white/10! shadow-2xl!"
+          >
+            View Documentation
+          </Button>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

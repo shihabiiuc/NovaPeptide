@@ -1,0 +1,273 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Section from "../components/ui/Section.astro";
+import Card from "../components/ui/Card.astro";
+import Button from "../components/ui/Button.astro";
+import { Image } from "astro:assets";
+import FacilityStats from "../components/react/FacilityStats";
+
+import ctaBgImg from "@assets/pexels-cherubs-26202153.jpg";
+
+import image1 from "@assets/symposium/pexels-bertellifotografia-3321793.jpg";
+import image2 from "@assets/symposium/pexels-icsa-833425-1708936.jpg";
+import image3 from "@assets/symposium/pexels-icsa-833425-1708987.jpg";
+import image4 from "@assets/symposium/pexels-icsa-833425-1709001.jpg";
+import image5 from "@assets/symposium/pexels-icsa-833425-1709003.jpg";
+import image6 from "@assets/symposium/pexels-jibarofoto-15325468.jpg";
+import image7 from "@assets/symposium/pexels-jmark-301987.jpg";
+import image8 from "@assets/symposium/pexels-jonathan-valdes-286676880-29410669.jpg";
+import image9 from "@assets/symposium/pexels-mubariz-mammadli-269811889-16765853.jpg";
+import image10 from "@assets/symposium/pexels-radik-2707-170977881-36772957.jpg";
+import image11 from "@assets/symposium/pexels-rezatavakoli-29335353.jpg";
+import image12 from "@assets/symposium/pexels-sokmeas-uy-113943-28314377.jpg";
+import image13 from "@assets/symposium/pexels-talharesitoglu-37307075.jpg";
+import image14 from "@assets/symposium/pexels-talharesitoglu-37307077.jpg";
+
+const images = [
+  { src: image1,  alt: "Symposium keynote presentation" },
+  { src: image2,  alt: "Peptide research panel discussion" },
+  { src: image3,  alt: "Conference networking session" },
+  { src: image4,  alt: "Laboratory showcase exhibit" },
+  { src: image5,  alt: "Scientific poster session" },
+  { src: image6,  alt: "Symposium opening ceremony" },
+  { src: image7,  alt: "Speaker delivering address" },
+  { src: image8,  alt: "Attendees at symposium" },
+  { src: image9,  alt: "Workshop in progress" },
+  { src: image10, alt: "Exhibition hall overview" },
+  { src: image11, alt: "Awards and recognition" },
+  { src: image12, alt: "Breakout session discussion" },
+  { src: image13, alt: "Evening reception" },
+  { src: image14, alt: "Closing plenary session" },
+];
+---
+
+<BaseLayout title="Symposium - NovaPeptide">
+  <!-- Hero Section -->
+  <section
+    class="relative h-[70vh] min-h-[500px] flex items-center overflow-hidden"
+  >
+    <div class="absolute inset-0">
+      <Image
+        src={ctaBgImg}
+        alt="NovaPeptide synthesis laboratory"
+        class="w-full h-full object-cover"
+      />
+      <div
+        class="absolute inset-0 bg-linear-to-r from-slate-900/95 via-slate-900/80 to-slate-900/50"
+      >
+      </div>
+    </div>
+
+    <div class="container mx-auto relative z-10 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-4xl mx-auto text-center">
+        <div
+          class="inline-flex items-center px-4 py-2 mb-6 bg-linear-to-r from-blue-600 to-teal-600 text-white text-sm font-semibold rounded-full shadow-lg"
+        >
+          <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+            <path
+              fill-rule="evenodd"
+              d="M7 2a1 1 0 00-.707 1.707L7 4.414v3.758a1 1 0 01-.293.707l-4 4C.817 14.769 2.156 18 4.828 18h10.343c2.673 0 4.012-3.231 2.122-5.121l-4-4A1 1 0 0113 8.172V4.414l.707-.707A1 1 0 0013 2H7zm2 6.172V4h2v4.172a3 3 0 00.879 2.12l1.027 1.028a4 4 0 00-2.171.102l-.47.156a4 4 0 01-2.53 0l-.563-.187a1.993 1.993 0 00-.114-.035l1.063-1.063A3 3 0 009 8.172z"
+              clip-rule="evenodd"></path>
+          </svg>
+          NovaPeptide
+        </div>
+
+        <h1
+          class="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight"
+        >
+          <span
+            class="text-transparent bg-clip-text bg-linear-to-r from-blue-400 via-teal-400 to-blue-400"
+            >Symposium</span
+          >
+        </h1>
+
+        <p
+          class="text-xl md:text-2xl text-slate-200 mb-10 max-w-3xl mx-auto leading-relaxed"
+        >
+          Connecting researchers to shape the future of peptide science.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <Button
+            href="/rfq"
+            size="lg"
+            class="bg-blue-600! hover:bg-blue-700! text-white! shadow-2xl!"
+          >
+            Request a Quote
+          </Button>
+          <Button
+            href="/contact"
+            size="lg"
+            variant="outline"
+            class="border-2! border-white! text-white! hover:bg-white/10! shadow-2xl!"
+          >
+            Contact Technical Team
+          </Button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="py-16 lg:py-24 bg-slate-50">
+  <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+ 
+    <!-- Section Header -->
+    <div class="max-w-2xl mx-auto text-center mb-12">
+      <span class="inline-block px-3 py-1 mb-4 bg-blue-100 text-blue-700 text-sm font-semibold rounded-full tracking-wide uppercase">
+        Photo Gallery
+      </span>
+      <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+        Symposium Highlights
+      </h2>
+      <p class="text-slate-500 text-lg leading-relaxed">
+        A look back at the moments, people, and breakthroughs that defined our annual peptide symposium.
+      </p>
+    </div>
+ 
+    <!-- Masonry Grid -->
+    <div class="columns-1 sm:columns-2 lg:columns-3 xl:columns-4 gap-4 space-y-4" id="masonry-gallery">
+      {images.map((image, index) => (
+        <div
+          class="gallery-item break-inside-avoid group relative overflow-hidden rounded-xl shadow-sm cursor-pointer"
+          data-index={index}
+        >
+          <Image
+            src={image.src}
+            alt={image.alt}
+            class="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105"
+          />
+          <!-- Hover overlay -->
+          <div class="absolute inset-0 bg-linear-to-t from-slate-900/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+            <p class="text-white text-sm font-medium translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+              {image.alt}
+            </p>
+          </div>
+        </div>
+      ))}
+    </div>
+ 
+  </div>
+</section>
+ 
+<!-- Lightbox -->
+<div
+  id="lightbox"
+  class="fixed inset-0 z-50 bg-slate-950/95 backdrop-blur-sm hidden items-center justify-center p-4"
+  aria-modal="true"
+  role="dialog"
+>
+  <!-- Close -->
+  <button
+    id="lightbox-close"
+    class="absolute top-4 right-4 z-10 w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors duration-200"
+    aria-label="Close gallery"
+  >
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+    </svg>
+  </button>
+ 
+  <!-- Prev -->
+  <button
+    id="lightbox-prev"
+    class="absolute left-4 top-1/2 -translate-y-1/2 z-10 w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors duration-200"
+    aria-label="Previous image"
+  >
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+    </svg>
+  </button>
+ 
+  <!-- Next -->
+  <button
+    id="lightbox-next"
+    class="absolute right-4 top-1/2 -translate-y-1/2 z-10 w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors duration-200"
+    aria-label="Next image"
+  >
+    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+    </svg>
+  </button>
+ 
+  <!-- Image container -->
+  <div class="max-w-5xl w-full flex flex-col items-center gap-4">
+    <img
+      id="lightbox-img"
+      src=""
+      alt=""
+      class="max-h-[80vh] max-w-full rounded-xl object-contain shadow-2xl"
+    />
+    <div class="flex items-center gap-4">
+      <p id="lightbox-caption" class="text-slate-300 text-sm text-center"></p>
+      <span id="lightbox-counter" class="text-slate-500 text-sm tabular-nums"></span>
+    </div>
+  </div>
+</div>
+ 
+<script>
+  const gallery = document.getElementById("masonry-gallery");
+  const lightbox = document.getElementById("lightbox");
+  const lightboxImg = document.getElementById("lightbox-img") as HTMLImageElement;
+  const lightboxCaption = document.getElementById("lightbox-caption");
+  const lightboxCounter = document.getElementById("lightbox-counter");
+  const closeBtn = document.getElementById("lightbox-close");
+  const prevBtn = document.getElementById("lightbox-prev");
+  const nextBtn = document.getElementById("lightbox-next");
+ 
+  const items = Array.from(document.querySelectorAll<HTMLElement>(".gallery-item"));
+  let current = 0;
+ 
+  function openLightbox(index: number) {
+    current = index;
+    updateLightbox();
+    lightbox!.classList.remove("hidden");
+    lightbox!.classList.add("flex");
+    document.body.style.overflow = "hidden";
+  }
+ 
+  function closeLightbox() {
+    lightbox!.classList.add("hidden");
+    lightbox!.classList.remove("flex");
+    document.body.style.overflow = "";
+  }
+ 
+  function updateLightbox() {
+    const item = items[current];
+    const img = item.querySelector("img")!;
+    lightboxImg!.src = img.src;
+    lightboxImg!.alt = img.alt;
+    lightboxCaption!.textContent = img.alt;
+    lightboxCounter!.textContent = `${current + 1} / ${items.length}`;
+  }
+ 
+  // Open on click
+  items.forEach((item, i) => {
+    item.addEventListener("click", () => openLightbox(i));
+  });
+ 
+  closeBtn?.addEventListener("click", closeLightbox);
+ 
+  prevBtn?.addEventListener("click", () => {
+    current = (current - 1 + items.length) % items.length;
+    updateLightbox();
+  });
+ 
+  nextBtn?.addEventListener("click", () => {
+    current = (current + 1) % items.length;
+    updateLightbox();
+  });
+ 
+  // Keyboard nav
+  document.addEventListener("keydown", (e) => {
+    if (lightbox!.classList.contains("hidden")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") { current = (current - 1 + items.length) % items.length; updateLightbox(); }
+    if (e.key === "ArrowRight") { current = (current + 1) % items.length; updateLightbox(); }
+  });
+ 
+  // Click backdrop to close
+  lightbox?.addEventListener("click", (e) => {
+    if (e.target === lightbox) closeLightbox();
+  });
+</script>
+
+</BaseLayout>

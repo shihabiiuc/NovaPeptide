@@ -1,0 +1,631 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+import Section from "@components/ui/Section.astro";
+import Card from "@components/ui/Card.astro";
+import { Image } from "astro:assets";
+import {
+  FileText,
+  Clock,
+  Shield,
+  CheckCircle2,
+  Phone,
+  Mail,
+  MessageCircle,
+  Award,
+  TrendingUp,
+  Users,
+} from "lucide-react";
+import khelaHobe from "@assets/pexels-tima-miroshnichenko-5428263.jpg";
+import lagaoThap from "@assets/adam-bezer-yhQImeP1c9s-unsplash.jpg";
+import one from "@assets/national-cancer-institute-s9WLlvDlbx4.jpg";
+import two from "@assets/national-cancer-institute-XknuBmnjbKg-unsplash.jpg";
+import three from "@assets/pexels-cherubs-26202153.jpg";
+import four from "@assets/pexels-lucas-guimaraes-bueno-258458556-13060612.jpg";
+import five from "@assets/pexels-yurashkoda-10514993.jpg";
+import six from "@assets/sieuwert-otterloo-AuR4z-edGAU-unsplash.jpg";
+---
+
+<BaseLayout title="About Us - NovaPeptide">
+  <!-- Hero Section with Professional Image -->
+  <section
+    class="relative h-[500px] md:h-[600px] flex items-center overflow-hidden"
+  >
+    <div class="absolute inset-0">
+      <Image
+        src={khelaHobe}
+        alt="NovaPeptide research laboratory"
+        class="w-full h-full object-cover"
+        width={2070}
+        height={1380}
+      />
+      <div
+        class="absolute inset-0 bg-linear-to-r from-slate-900/95 via-blue-900/90 to-slate-900/85"
+      >
+      </div>
+    </div>
+
+    <div class="container mx-auto relative z-10 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-4xl mx-auto text-center">
+        <div
+          class="inline-flex items-center px-4 py-2 mb-6 bg-linear-to-r from-blue-600 to-teal-600 text-white text-sm font-semibold rounded-full shadow-lg animate-fadeInUp"
+        >
+          <FileText className="w-4 h-4 mr-2" />
+          NovaPeptide
+        </div>
+
+        <h1
+          class="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight animate-fadeInUp"
+          style="animation-delay: 0.1s"
+        >
+          About Us
+        </h1>
+
+        <p
+          class="text-xl md:text-2xl text-slate-200 mb-8 max-w-3xl mx-auto leading-relaxed animate-fadeInUp"
+          style="animation-delay: 0.2s"
+        >
+          Advancing peptide science through innovation, quality, and trusted
+          expertise.
+        </p>
+
+        <div
+          class="grid grid-cols-2 md:grid-cols-4 gap-6 pt-8 border-t border-white/20 animate-fadeInUp"
+          style="animation-delay: 0.3s"
+        >
+          <div class="group">
+            <div
+              class="text-3xl md:text-4xl font-bold text-transparent bg-clip-text bg-linear-to-r from-white to-blue-200 mb-1"
+            >
+              25+
+            </div>
+            <div
+              class="text-sm text-slate-300 group-hover:text-teal-300 transition-colors"
+            >
+              Years of Experience
+            </div>
+          </div>
+          <div class="group">
+            <div
+              class="text-3xl md:text-4xl font-bold text-transparent bg-clip-text bg-linear-to-r from-white to-blue-200 mb-1"
+            >
+              150+
+            </div>
+            <div
+              class="text-sm text-slate-300 group-hover:text-teal-300 transition-colors"
+            >
+              Research Peptides
+            </div>
+          </div>
+          <div class="group">
+            <div
+              class="text-3xl md:text-4xl font-bold text-transparent bg-clip-text bg-linear-to-r from-white to-blue-200 mb-1"
+            >
+              99.8%
+            </div>
+            <div
+              class="text-sm text-slate-300 group-hover:text-teal-300 transition-colors"
+            >
+              Purity Standard
+            </div>
+          </div>
+          <div class="group">
+            <div
+              class="text-3xl md:text-4xl font-bold text-transparent bg-clip-text bg-linear-to-r from-white to-blue-200 mb-1"
+            >
+              60+
+            </div>
+            <div
+              class="text-sm text-slate-300 group-hover:text-teal-300 transition-colors"
+            >
+              Countries Served
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Section -->
+  <Section background="gray">
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+      <!-- Main Content -->
+      <div class="lg:col-span-2">
+        <Card>
+          <!-- Who We Are -->
+          <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-4">
+            Who We Are
+          </h2>
+          <p class="text-slate-600 leading-relaxed mb-6">
+            NovaPeptide is a dedicated peptide research company with over 25
+            years of experience supplying high-quality research peptides, custom
+            synthesis services, and laboratory reagents to the global scientific
+            community. Founded on a commitment to precision and reliability, we
+            have grown into a trusted partner for researchers, biotechnology
+            organizations, and pharmaceutical laboratories in more than 60
+            countries.
+          </p>
+          <p class="text-slate-600 leading-relaxed mb-8">
+            Our team combines deep scientific expertise with a rigorous quality
+            management system to ensure that every product we deliver meets the
+            highest standards of purity, consistency, and documentation. Whether
+            you need a catalog peptide, a complex custom sequence, or specialty
+            synthesis reagents, NovaPeptide is equipped to support your research
+            from start to finish.
+          </p>
+
+          <!-- Image -->
+          <div class="rounded-xl overflow-hidden mb-8 shadow-md">
+            <Image
+              src={one}
+              alt="NovaPeptide research laboratory"
+              class="w-full h-64 object-cover"
+            />
+          </div>
+
+          <!-- Our Mission -->
+          <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-4">
+            Our Mission
+          </h2>
+          <p class="text-slate-600 leading-relaxed mb-8">
+            Our mission is to accelerate scientific progress by providing
+            researchers worldwide with the highest quality peptide products,
+            responsive technical support, and dependable laboratory solutions.
+            We believe that reliable science begins with reliable materials —
+            and we hold ourselves to that standard in everything we produce.
+          </p>
+
+          <!-- Two-column image grid -->
+          <div class="grid grid-cols-2 gap-4 mb-8">
+            <div class="rounded-xl overflow-hidden shadow-md">
+              <Image
+                src={two}
+                alt="Analytical laboratory instrumentation"
+                class="w-full h-48 object-cover"
+              />
+            </div>
+            <div class="rounded-xl overflow-hidden shadow-md">
+              <Image
+                src={three}
+                alt="Peptide synthesis process"
+                class="w-full h-48 object-cover"
+              />
+            </div>
+          </div>
+
+          <!-- What We Do -->
+          <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-4">
+            What We Do
+          </h2>
+          <p class="text-slate-600 leading-relaxed mb-6">
+            NovaPeptide offers a comprehensive portfolio of research solutions
+            spanning three core areas: catalog peptides, custom peptide
+            synthesis, and laboratory reagents. Our catalog includes more than
+            150 research-grade peptides available for immediate order, covering
+            a broad range of research applications from drug discovery and
+            proteomics to antibody research and diagnostic development.
+          </p>
+          <p class="text-slate-600 leading-relaxed mb-6">
+            For projects requiring tailored sequences or specialized
+            modifications, our custom synthesis team works directly with
+            researchers to design and produce peptides that meet precise
+            specifications. Every batch is verified through rigorous analytical
+            testing, and full quality documentation is provided with each
+            shipment.
+          </p>
+
+          <!-- Key capabilities list -->
+          <ul class="space-y-3 mb-8">
+            {
+              [
+                "Custom peptide synthesis from standard to highly modified sequences",
+                "Solid Phase Peptide Synthesis (SPPS) using Fmoc and Boc chemistry",
+                "Comprehensive analytical characterization including HPLC and MS",
+                "Full range of synthesis reagents, resins, and specialty building blocks",
+                "Technical consultation and documentation support for every project",
+              ].map((item) => (
+                <li class="flex items-start gap-3 text-slate-700">
+                  <span class="mt-1 w-5 h-5 flex-shrink-0 rounded-full bg-teal-100 flex items-center justify-center">
+                    <svg
+                      class="w-3 h-3 text-teal-600"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="3"
+                        d="M5 13l4 4L19 7"
+                      />
+                    </svg>
+                  </span>
+                  {item}
+                </li>
+              ))
+            }
+          </ul>
+
+          <!-- Image -->
+          <div class="rounded-xl overflow-hidden mb-8 shadow-md">
+            <Image
+              src={four}
+              alt="Quality control and analytical testing"
+              class="w-full h-64 object-cover"
+            />
+          </div>
+
+          <!-- Our Facilities -->
+          <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-4">
+            Our Facilities
+          </h2>
+          <p class="text-slate-600 leading-relaxed mb-6">
+            Our modern laboratories are equipped with advanced peptide
+            synthesizers, state-of-the-art analytical instrumentation, and
+            dedicated quality control systems. From automated synthesis
+            platforms to HPLC and mass spectrometry suites, our infrastructure
+            is designed to support both standard and highly complex peptide
+            projects with precision and efficiency.
+          </p>
+          <p class="text-slate-600 leading-relaxed mb-8">
+            All manufacturing operations follow documented quality procedures
+            aligned with ISO 9001 standards. Batch traceability, comprehensive
+            testing, and thorough certificate of analysis documentation are
+            standard practice for every order we fulfill.
+          </p>
+
+          <!-- Two-column image grid -->
+          <div class="grid grid-cols-2 gap-4 mb-8">
+            <div class="rounded-xl overflow-hidden shadow-md">
+              <Image
+                src={five}
+                alt="Laboratory facility interior"
+                class="w-full h-48 object-cover"
+              />
+            </div>
+            <div class="rounded-xl overflow-hidden shadow-md">
+              <Image
+                src={six}
+                alt="Research and development team"
+                class="w-full h-48 object-cover"
+              />
+            </div>
+          </div>
+
+          <!-- Our Commitment -->
+          <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-4">
+            Our Commitment to Researchers
+          </h2>
+          <p class="text-slate-600 leading-relaxed mb-4">
+            We understand that the quality of your research depends on the
+            quality of your materials. That is why NovaPeptide maintains a 99.8%
+            purity standard across our product range and backs every order with
+            detailed analytical data, certificates of analysis, and responsive
+            technical support.
+          </p>
+          <p class="text-slate-600 leading-relaxed">
+            From university laboratories to large pharmaceutical organizations,
+            our clients rely on NovaPeptide because we are consistent,
+            transparent, and genuinely invested in the success of their work. We
+            are proud to support scientific discovery worldwide and look forward
+            to contributing to your next research milestone.
+          </p>
+        </Card>
+      </div>
+
+      <!-- Sidebar -->
+      <div class="space-y-6">
+        <!-- Contact Info Card -->
+        <Card class="bg-linear-to-br from-blue-50 to-teal-50 border-blue-200">
+          <div class="flex items-center mb-4">
+            <div
+              class="w-10 h-10 rounded-lg bg-linear-to-br from-blue-600 to-teal-600 flex items-center justify-center mr-3"
+            >
+              <Phone className="w-5 h-5 text-white" />
+            </div>
+            <h3 class="text-xl font-bold text-gray-900">Get in Touch</h3>
+          </div>
+          <div class="space-y-4 text-sm">
+            <div
+              class="flex items-start space-x-3 p-3 bg-white rounded-lg hover:shadow-md transition-shadow"
+            >
+              <div
+                class="w-10 h-10 rounded-lg bg-blue-100 flex items-center justify-center shrink-0"
+              >
+                <Phone className="w-5 h-5 text-blue-600" />
+              </div>
+              <div>
+                <div class="font-semibold text-gray-900">Phone</div>
+                <div class="text-gray-600 font-medium">502-968-2223</div>
+                <div class="text-gray-500 text-xs">Mon–Fri, 8am–6pm EST</div>
+              </div>
+            </div>
+
+            <div
+              class="flex items-start space-x-3 p-3 bg-white rounded-lg hover:shadow-md transition-shadow"
+            >
+              <div
+                class="w-10 h-10 rounded-lg bg-teal-100 flex items-center justify-center shrink-0"
+              >
+                <Mail className="w-5 h-5 text-teal-600" />
+              </div>
+              <div>
+                <div class="font-semibold text-gray-900">Email</div>
+                <div class="text-gray-600 font-medium">
+                  info@novapeptide.com
+                </div>
+                <div class="text-gray-500 text-xs">Reply within 24 hours</div>
+              </div>
+            </div>
+
+            <div
+              class="flex items-start space-x-3 p-3 bg-white rounded-lg hover:shadow-md transition-shadow"
+            >
+              <div
+                class="w-10 h-10 rounded-lg bg-green-100 flex items-center justify-center shrink-0"
+              >
+                <MessageCircle className="w-5 h-5 text-green-600" />
+              </div>
+              <div>
+                <div class="font-semibold text-gray-900">Live Chat</div>
+                <div class="text-gray-600 font-medium">
+                  <p>
+                    <a href="/livechat" target="_blank"
+                      >Click this link to chat with customer support</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </Card>
+
+        <!-- What to Expect Card -->
+        <Card
+          class="bg-linear-to-br from-primary-50 via-blue-50 to-secondary-50 border-primary-200"
+        >
+          <div class="flex items-center mb-4">
+            <div
+              class="w-10 h-10 rounded-lg bg-linear-to-br from-primary-600 to-blue-600 flex items-center justify-center mr-3"
+            >
+              <Clock className="w-5 h-5 text-white" />
+            </div>
+            <h3 class="text-xl font-bold text-gray-900">What to Expect</h3>
+          </div>
+          <ol class="space-y-4 text-sm">
+            <li
+              class="flex items-start space-x-3 p-3 bg-white rounded-lg hover:shadow-md transition-shadow"
+            >
+              <span
+                class="shrink-0 w-8 h-8 rounded-full bg-linear-to-br from-blue-600 to-blue-700 text-white flex items-center justify-center font-bold text-sm shadow-md"
+                >1</span
+              >
+              <div>
+                <span class="text-gray-900 font-semibold block">Inquiry</span>
+                <span class="text-gray-600"
+                  >Submit your project details or product request</span
+                >
+              </div>
+            </li>
+            <li
+              class="flex items-start space-x-3 p-3 bg-white rounded-lg hover:shadow-md transition-shadow"
+            >
+              <span
+                class="shrink-0 w-8 h-8 rounded-full bg-linear-to-br from-teal-600 to-teal-700 text-white flex items-center justify-center font-bold text-sm shadow-md"
+                >2</span
+              >
+              <div>
+                <span class="text-gray-900 font-semibold block"
+                  >Consultation</span
+                >
+                <span class="text-gray-600"
+                  >Our team reviews your requirements within 24 hours</span
+                >
+              </div>
+            </li>
+            <li
+              class="flex items-start space-x-3 p-3 bg-white rounded-lg hover:shadow-md transition-shadow"
+            >
+              <span
+                class="shrink-0 w-8 h-8 rounded-full bg-linear-to-br from-green-600 to-green-700 text-white flex items-center justify-center font-bold text-sm shadow-md"
+                >3</span
+              >
+              <div>
+                <span class="text-gray-900 font-semibold block">Proposal</span>
+                <span class="text-gray-600"
+                  >Receive a detailed quote with timeline and specifications</span
+                >
+              </div>
+            </li>
+            <li
+              class="flex items-start space-x-3 p-3 bg-white rounded-lg hover:shadow-md transition-shadow"
+            >
+              <span
+                class="shrink-0 w-8 h-8 rounded-full bg-linear-to-br from-purple-600 to-purple-700 text-white flex items-center justify-center font-bold text-sm shadow-md"
+                >4</span
+              >
+              <div>
+                <span class="text-gray-900 font-semibold block">Delivery</span>
+                <span class="text-gray-600"
+                  >Products shipped with full analytical documentation</span
+                >
+              </div>
+            </li>
+          </ol>
+        </Card>
+
+        <!-- Why Choose Us Card -->
+        <Card class="bg-linear-to-br from-slate-50 to-gray-50 border-slate-200">
+          <div class="flex items-center mb-4">
+            <div
+              class="w-10 h-10 rounded-lg bg-linear-to-br from-green-600 to-emerald-600 flex items-center justify-center mr-3"
+            >
+              <Award className="w-5 h-5 text-white" />
+            </div>
+            <h3 class="text-xl font-bold text-gray-900">Why Choose Us?</h3>
+          </div>
+          <ul class="space-y-3 text-sm">
+            <li
+              class="flex items-start space-x-3 p-3 bg-white rounded-lg hover:shadow-md transition-shadow"
+            >
+              <div
+                class="w-8 h-8 rounded-lg bg-green-100 flex items-center justify-center shrink-0"
+              >
+                <TrendingUp className="w-4 h-4 text-green-600" />
+              </div>
+              <span class="text-gray-700 pt-1"
+                >25+ years of peptide research expertise</span
+              >
+            </li>
+            <li
+              class="flex items-start space-x-3 p-3 bg-white rounded-lg hover:shadow-md transition-shadow"
+            >
+              <div
+                class="w-8 h-8 rounded-lg bg-blue-100 flex items-center justify-center shrink-0"
+              >
+                <CheckCircle2 className="w-4 h-4 text-blue-600" />
+              </div>
+              <span class="text-gray-700 pt-1"
+                >99.8% purity standard across all products</span
+              >
+            </li>
+            <li
+              class="flex items-start space-x-3 p-3 bg-white rounded-lg hover:shadow-md transition-shadow"
+            >
+              <div
+                class="w-8 h-8 rounded-lg bg-purple-100 flex items-center justify-center shrink-0"
+              >
+                <Shield className="w-4 h-4 text-purple-600" />
+              </div>
+              <span class="text-gray-700 pt-1"
+                >ISO 9001 certified quality management</span
+              >
+            </li>
+            <li
+              class="flex items-start space-x-3 p-3 bg-white rounded-lg hover:shadow-md transition-shadow"
+            >
+              <div
+                class="w-8 h-8 rounded-lg bg-teal-100 flex items-center justify-center shrink-0"
+              >
+                <Users className="w-4 h-4 text-teal-600" />
+              </div>
+              <span class="text-gray-700 pt-1"
+                >Dedicated technical support team</span
+              >
+            </li>
+          </ul>
+        </Card>
+      </div>
+    </div>
+  </Section>
+
+  <!-- Trust & Success Section -->
+  <Section background="white">
+    <div class="text-center mb-12">
+      <div
+        class="inline-block px-4 py-2 mb-4 bg-blue-100 text-blue-800 text-sm font-semibold rounded-full"
+      >
+        Trusted by Researchers
+      </div>
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+        Supporting Innovation in <span
+          class="text-transparent bg-clip-text bg-linear-to-r from-blue-600 to-teal-600"
+          >Peptide Science</span
+        >
+      </h2>
+      <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+        NovaPeptide is committed to providing high-quality peptide synthesis
+        services and research reagents that help scientists, laboratories, and
+        biotechnology organizations achieve reliable research outcomes.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+      <Card class="text-center hover:shadow-xl transition-all duration-300">
+        <div
+          class="w-16 h-16 rounded-full bg-linear-to-br from-blue-600 to-teal-600 flex items-center justify-center mx-auto mb-4"
+        >
+          <Shield className="w-8 h-8 text-white" />
+        </div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2">
+          High-Quality Products
+        </h3>
+        <p class="text-gray-600">
+          Premium peptides and synthesis reagents manufactured to support
+          consistent research results.
+        </p>
+      </Card>
+
+      <Card class="text-center hover:shadow-xl transition-all duration-300">
+        <div
+          class="w-16 h-16 rounded-full bg-linear-to-br from-green-600 to-emerald-600 flex items-center justify-center mx-auto mb-4"
+        >
+          <TrendingUp className="w-8 h-8 text-white" />
+        </div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2">Custom Solutions</h3>
+        <p class="text-gray-600">
+          Tailored peptide synthesis and modification services designed around
+          your project requirements.
+        </p>
+      </Card>
+
+      <Card class="text-center hover:shadow-xl transition-all duration-300">
+        <div
+          class="w-16 h-16 rounded-full bg-linear-to-br from-purple-600 to-pink-600 flex items-center justify-center mx-auto mb-4"
+        >
+          <Users className="w-8 h-8 text-white" />
+        </div>
+        <h3 class="text-xl font-bold text-gray-900 mb-2">
+          Expert Technical Support
+        </h3>
+        <p class="text-gray-600">
+          Our experienced team is available to assist with product selection,
+          technical questions, and custom synthesis projects.
+        </p>
+      </Card>
+    </div>
+
+    <!-- Visual Showcase -->
+    <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+      <div class="absolute inset-0">
+        <Image
+          src={lagaoThap}
+          alt="NovaPeptide research facility"
+          class="w-full h-full object-cover"
+          width={2070}
+          height={800}
+        />
+        <div
+          class="absolute inset-0 bg-linear-to-r from-slate-900/90 via-blue-900/80 to-slate-900/70"
+        >
+        </div>
+      </div>
+      <div class="relative z-10 p-12 md:p-16 text-center text-white">
+        <h3 class="text-3xl md:text-4xl font-bold mb-4">
+          Ready to Advance Your Research?
+        </h3>
+        <p class="text-xl text-slate-200 mb-8 max-w-2xl mx-auto">
+          Whether you need custom peptide synthesis, premium research reagents,
+          or technical guidance, NovaPeptide is here to support your scientific
+          goals with reliable solutions and expert service.
+        </p>
+        <a
+          href="/rfq"
+          class="inline-flex items-center px-8 py-4 bg-linear-to-r from-blue-600 to-teal-600 hover:from-blue-700 hover:to-teal-700 text-white font-semibold rounded-lg shadow-lg hover:shadow-xl transition-all duration-200"
+        >
+          Request a Quote
+          <svg
+            class="w-5 h-5 ml-2"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </Section>
+</BaseLayout>
