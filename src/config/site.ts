@@ -7,18 +7,10 @@ export const SITE = {
   author: "NovaPeptide",
 } as const;
 
-// export const NAVIGATION = [
-//   { name: "Home", href: "/" },
-//   { name: "Capabilities", href: "/capabilities" },
-//   { name: "Use Cases", href: "/use-cases" },
-//   { name: "Facilities", href: "/facilities" },
-//   { name: "Request Quote", href: "/rfq" },
-//   { name: "Documentation", href: "/documentation" },
-// ] as const;
 export const NAVIGATION = [
   { name: "Home", href: "/" },
-  { name: "Peptide Synthesizers", href: "#" },
-  { name: "Peptides", href: "#" },
+  { name: "Peptide Synthesizers", href: "/peptide-synthesizers" },
+  { name: "Peptides", href: "/peptides" },
   { name: "Documentation", href: "/documentation" },
   { name: "Reagents", href: "#" },
   { name: "Symposium", href: "#" },

@@ -16,124 +16,126 @@ import heroBgImg from '@assets/photo-1454165804606-c3d57bc86b40.jpg';
 
 // Icon SVG paths
 const iconPaths = {
-  zap: 'M13 10V3L4 14h7v7l9-11h-7z',
-  book: 'M4 19.5A2.5 2.5 0 0 1 6.5 17H20M4 19.5A2.5 2.5 0 0 0 6.5 22H20M6.5 17V2H20v15H6.5z',
-  code: 'm16 18 6-6-6-6M8 6l-6 6 6 6',
-  shield: 'M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z',
-  lightbulb: 'M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 1 1 7.072 0l-.548.547A3.374 3.374 0 0 1 14 18.469V19a2 2 0 1 1-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z',
-  fileText: 'M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z M14 2v6h6 M16 13H8 M16 17H8 M10 9H8'
+  flask:    'M9 3h6m-6 0v6l-4 9a1 1 0 00.9 1.45h12.2A1 1 0 0019 18l-4-9V3M9 3h6',
+  shield:   'M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z',
+  molecule: 'M12 8c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM4 12c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm12 0c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zM6.34 7.76a2 2 0 10-1.41 1.41l3.54 3.54a2 2 0 101.41-1.41L6.34 7.76zm9.9 9.9a2 2 0 101.41-1.41l-3.54-3.54a2 2 0 10-1.41 1.41l3.54 3.54z',
+  clipboard:'M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4',
+  chart:    'M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z',
+  fileText: 'M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z M14 2v6h6 M16 13H8 M16 17H8 M10 9H8'
 };
 
 const docCategories = [
   {
-    title: 'Getting Started',
-    iconPath: iconPaths.zap,
+    title: 'Peptide Synthesis Guide',
+    iconPath: iconPaths.flask,
     image: gettingStartedImg,
     color: 'from-blue-500 to-cyan-500',
     bgColor: 'bg-blue-50',
     iconColor: 'text-blue-600',
     docs: [
-      { title: 'Quick Start Guide', description: 'Get up and running in minutes with our comprehensive onboarding guide', type: 'PDF', size: '2.4 MB' },
-      { title: 'Onboarding Checklist', description: 'Everything you need to get started with our platform', type: 'PDF', size: '1.8 MB' },
-      { title: 'Service Overview', description: 'Understand our complete range of capabilities and services', type: 'PDF', size: '3.2 MB' }
+      { title: 'Solid Phase Synthesis Overview', description: 'Introduction to Fmoc and Boc SPPS strategies, resin selection, and coupling reagent choice.', type: 'PDF', size: '2.4 MB' },
+      { title: 'Custom Peptide Order Guide', description: 'Step-by-step instructions for submitting custom peptide sequences, scale, and purity requirements.', type: 'PDF', size: '1.8 MB' },
+      { title: 'Sequence Notation Standards', description: 'Accepted single-letter and three-letter amino acid codes, modification notation, and special residues.', type: 'PDF', size: '1.2 MB' }
     ]
   },
   {
-    title: 'Operations Manual',
-    iconPath: iconPaths.book,
+    title: 'Modifications & Conjugations',
+    iconPath: iconPaths.molecule,
     image: onboardingChecklistImg,
     color: 'from-purple-500 to-pink-500',
     bgColor: 'bg-purple-50',
     iconColor: 'text-purple-600',
     docs: [
-      { title: 'Warehousing Procedures', description: 'Complete storage and handling guidelines for all product types', type: 'PDF', size: '4.1 MB' },
-      { title: 'Manufacturing Processes', description: 'Quality control standards and production workflows', type: 'PDF', size: '5.3 MB' },
-      { title: 'Shipping Guidelines', description: 'Transportation protocols and delivery procedures', type: 'PDF', size: '3.7 MB' },
-      { title: 'Safety Protocols', description: 'Comprehensive workplace safety and compliance standards', type: 'PDF', size: '2.9 MB' }
+      { title: 'N- & C-Terminal Modifications', description: 'Available acetylation, amidation, biotinylation, and fluorescent label options.', type: 'PDF', size: '3.1 MB' },
+      { title: 'PEGylation Services', description: 'Guidelines for PEG chain selection, attachment sites, and impact on solubility and half-life.', type: 'PDF', size: '2.7 MB' },
+      { title: 'Stapled & Cyclic Peptides', description: 'Design considerations for lactam bridges, disulfide cyclization, and hydrocarbon stapling.', type: 'PDF', size: '4.2 MB' },
+      { title: 'Isotope Labeling Guide', description: 'Stable isotope (¹³C, ¹⁵N, ²H) incorporation for quantitative mass spectrometry workflows.', type: 'PDF', size: '2.9 MB' }
     ]
   },
   {
-    title: 'Technical Documentation',
-    iconPath: iconPaths.code,
+    title: 'Analytical & QC Documentation',
+    iconPath: iconPaths.chart,
     image: serviceOverviewImg,
     color: 'from-green-500 to-emerald-500',
     bgColor: 'bg-green-50',
     iconColor: 'text-green-600',
     docs: [
-      { title: 'API Integration Guide', description: 'Connect your systems with our RESTful API endpoints', type: 'PDF', size: '6.2 MB' },
-      { title: 'EDI Specifications', description: 'Electronic data interchange standards and formats', type: 'PDF', size: '4.8 MB' },
-      { title: 'WMS User Manual', description: 'Complete warehouse management system documentation', type: 'PDF', size: '8.5 MB' },
-      { title: 'Tracking Portal Guide', description: 'Real-time shipment tracking and monitoring tools', type: 'PDF', size: '3.1 MB' }
+      { title: 'HPLC Purity Analysis', description: 'Methodology for reverse-phase HPLC purity assessment and interpretation of chromatograms.', type: 'PDF', size: '3.5 MB' },
+      { title: 'Mass Spectrometry Verification', description: 'ESI-MS and MALDI-TOF protocols used to confirm molecular weight and sequence integrity.', type: 'PDF', size: '4.1 MB' },
+      { title: 'Certificate of Analysis (CoA)', description: 'Sample CoA template showing purity, mass confirmation, appearance, and storage conditions.', type: 'PDF', size: '1.4 MB' },
+      { title: 'Amino Acid Analysis', description: 'Hydrolysis and derivatization procedures for quantitative amino acid composition analysis.', type: 'PDF', size: '2.6 MB' }
     ]
   },
   {
-    title: 'Compliance & Certifications',
+    title: 'GMP & Regulatory Compliance',
     iconPath: iconPaths.shield,
     image: technicalDocumentationImg,
     color: 'from-amber-500 to-orange-500',
     bgColor: 'bg-amber-50',
     iconColor: 'text-amber-600',
     docs: [
-      { title: 'ISO 9001 Certificate', description: 'Quality management system certification documentation', type: 'PDF', size: '1.2 MB' },
-      { title: 'FDA Registration', description: 'Food and drug administration compliance records', type: 'PDF', size: '2.3 MB' },
-      { title: 'C-TPAT Certification', description: 'Customs trade partnership against terrorism', type: 'PDF', size: '1.8 MB' },
-      { title: 'Safety Data Sheets', description: 'Comprehensive material safety information database', type: 'PDF', size: '5.4 MB' }
+      { title: 'GMP Manufacturing Overview', description: 'Facility standards, batch record documentation, and quality system requirements for GMP peptides.', type: 'PDF', size: '5.3 MB' },
+      { title: 'ICH Q7 Compliance Summary', description: 'How our production processes align with ICH Q7 guidelines for active pharmaceutical ingredients.', type: 'PDF', size: '3.8 MB' },
+      { title: 'FDA DMF Filing Support', description: 'Documentation support for Drug Master File submissions including peptide API characterization.', type: 'PDF', size: '2.3 MB' },
+      { title: 'Impurity Profiling Standards', description: 'Methods for identifying and quantifying related substances, residual solvents, and counterions.', type: 'PDF', size: '4.7 MB' }
     ]
   },
   {
-    title: 'Best Practices',
-    iconPath: iconPaths.lightbulb,
+    title: 'Handling & Storage',
+    iconPath: iconPaths.clipboard,
     image: operationsManualImg,
     color: 'from-indigo-500 to-blue-500',
     bgColor: 'bg-indigo-50',
     iconColor: 'text-indigo-600',
     docs: [
-      { title: 'Inventory Optimization', description: 'Strategies to maximize efficiency and reduce costs', type: 'PDF', size: '3.6 MB' },
-      { title: 'Packaging Guidelines', description: 'Best practices for product protection and presentation', type: 'PDF', size: '2.8 MB' },
-      { title: 'Supply Chain Tips', description: 'Proven methods to streamline your operations', type: 'PDF', size: '4.2 MB' },
-      { title: 'Sustainability Guide', description: 'Eco-friendly logistics solutions and practices', type: 'PDF', size: '3.9 MB' }
+      { title: 'Lyophilized Peptide Handling', description: 'Best practices for reconstitution, aliquoting, and avoiding freeze-thaw degradation.', type: 'PDF', size: '2.1 MB' },
+      { title: 'Solubility Troubleshooting', description: 'Strategies for dissolving difficult peptides including hydrophobic, charged, and aggregation-prone sequences.', type: 'PDF', size: '1.9 MB' },
+      { title: 'Long-Term Storage Conditions', description: 'Temperature, light, and humidity recommendations for maintaining peptide stability over time.', type: 'PDF', size: '1.5 MB' },
+      { title: 'Cold Chain Shipping Protocol', description: 'Dry ice and cold pack packaging standards for temperature-sensitive peptide shipments.', type: 'PDF', size: '2.4 MB' }
     ]
   },
   {
-    title: 'Forms & Templates',
+    title: 'Order Forms & Templates',
     iconPath: iconPaths.fileText,
     image: formsTemplatesImg,
     color: 'from-teal-500 to-cyan-500',
     bgColor: 'bg-teal-50',
     iconColor: 'text-teal-600',
     docs: [
-      { title: 'Bill of Lading Template', description: 'Standard shipping documentation template', type: 'DOC', size: '0.5 MB' },
-      { title: 'Packing List Form', description: 'Itemized shipment details and inventory form', type: 'XLS', size: '0.3 MB' },
-      { title: 'Inspection Checklist', description: 'Quality control and verification template', type: 'DOC', size: '0.4 MB' },
-      { title: 'Incident Report Form', description: 'Standardized issue reporting and tracking form', type: 'PDF', size: '0.6 MB' }
+      { title: 'Custom Synthesis Request Form', description: 'Downloadable order form for custom peptide sequences, scale, purity grade, and modification requests.', type: 'DOC', size: '0.4 MB' },
+      { title: 'Bulk Order Quotation Template', description: 'Spreadsheet template for submitting multi-peptide library or large-scale production quote requests.', type: 'XLS', size: '0.3 MB' },
+      { title: 'NDA / Confidentiality Agreement', description: 'Standard non-disclosure agreement for proprietary sequence and project confidentiality.', type: 'PDF', size: '0.5 MB' },
+      { title: 'Incoming Sample Submission Form', description: 'Use when sending reference standards or raw materials for analysis or custom conjugation work.', type: 'PDF', size: '0.4 MB' }
     ]
   }
 ];
 
+
+
 const faqs = [
   {
-    question: 'How do I access the customer portal?',
-    answer: 'Contact your account manager to receive login credentials for our secure customer portal. Once registered, you can track shipments, view inventory, generate reports, and manage your account 24/7 from anywhere in the world.'
+    question: 'What purity grades do you offer for custom peptides?',
+    answer: 'We offer crude, >70%, >80%, >90%, >95%, and >98% purity grades by HPLC. Research-grade applications typically use >90%, while therapeutic or analytical reference standards require >95% or >98%. Each order ships with a Certificate of Analysis confirming purity and mass.'
   },
   {
-    question: 'What file formats are supported for EDI?',
-    answer: 'We support all standard EDI formats including X12 (850, 856, 810, 997, etc.), EDIFACT, and custom XML formats. Our integration team can work with your existing systems to ensure seamless data exchange and compatibility.'
+    question: 'What is the typical turnaround time for a custom peptide order?',
+    answer: 'Standard turnaround is 5–10 business days for most research-grade peptides up to 30 residues at >95% purity. Longer sequences, difficult sequences, or GMP-grade orders may require 3–6 weeks. Rush synthesis options are available — contact us for availability.'
   },
   {
-    question: 'Where can I find safety data sheets (SDS)?',
-    answer: 'All safety data sheets are available in the Compliance & Certifications section of this documentation center. You can also request specific SDS documents directly from your account manager or through our support portal.'
+    question: 'Do you synthesize peptides with non-standard or unusual amino acids?',
+    answer: 'Yes. We routinely incorporate D-amino acids, N-methylated residues, phosphorylated residues (pSer, pThr, pTyr), unnatural amino acids, and a range of fluorescent labels. Please include full modification details when submitting your sequence.'
   },
   {
-    question: 'How often is documentation updated?',
-    answer: 'Documentation is reviewed and updated quarterly, or more frequently as needed for regulatory changes, system updates, or process improvements. You will be notified of any critical updates via email and through the customer portal.'
+    question: 'How should I store my lyophilized peptide upon receipt?',
+    answer: 'Lyophilized peptides should be stored at -20°C in a dry environment, away from light. Avoid repeated freeze-thaw cycles by aliquoting upon first reconstitution. Hydrophilic peptides are generally stable at -20°C for 12+ months; hydrophobic or cysteine-containing peptides may require -80°C for long-term storage.'
   },
   {
-    question: 'Can I download multiple documents at once?',
-    answer: 'Yes, you can select multiple documents and download them as a ZIP archive. Simply use the bulk selection feature available in each category section to download multiple files simultaneously.'
+    question: 'Can you provide GMP-grade peptides for clinical or pharmaceutical use?',
+    answer: 'Yes. We offer GMP synthesis services compliant with ICH Q7 guidelines, including full batch documentation, impurity profiling, residual solvent analysis, and support for FDA Drug Master File (DMF) submissions. Contact our team to discuss your regulatory requirements.'
   },
   {
-    question: 'Is there a mobile app for accessing documentation?',
-    answer: 'Yes, our mobile application is available for both iOS and Android devices. You can download it from the App Store or Google Play Store. The app provides full access to all documentation and features offline reading capabilities.'
+    question: 'What file format should I use to submit my peptide sequence?',
+    answer: 'Sequences can be submitted using standard single-letter or three-letter amino acid codes. Modifications should be noted in brackets adjacent to the relevant residue (e.g., K[Biotin], pS for phosphoserine). Download our Custom Synthesis Request Form from the Order Forms section for a guided submission template.'
   }
 ];
 ---
@@ -229,21 +231,20 @@ const faqs = [
         </div>
         <div class="mt-4 flex flex-wrap gap-2">
           <span class="text-sm text-gray-500">Quick links:</span>
-          <a href="#getting-started" class="text-sm text-blue-600 hover:text-blue-800 font-medium">Getting Started</a>
+          <a href="#peptide-synthesis-guide" class="text-sm text-blue-600 hover:text-blue-800 font-medium">Synthesis Guide</a>
           <span class="text-gray-300">•</span>
-          <a href="#api" class="text-sm text-blue-600 hover:text-blue-800 font-medium">API Docs</a>
+          <a href="#gmp-regulatory-compliance" class="text-sm text-blue-600 hover:text-blue-800 font-medium">GMP & Compliance</a>
           <span class="text-gray-300">•</span>
-          <a href="#compliance" class="text-sm text-blue-600 hover:text-blue-800 font-medium">Compliance</a>
+          <a href="#analytical-qc-documentation" class="text-sm text-blue-600 hover:text-blue-800 font-medium">QC & Analytics</a>
           <span class="text-gray-300">•</span>
-          <a href="#faq" class="text-sm text-blue-600 hover:text-blue-800 font-medium">FAQ</a>
-        </div>
+          <a href="#faq" class="text-sm text-blue-600 hover:text-blue-800 font-medium">FAQ</a></div>
       </Card>
     </div>
 
     <!-- Documentation Categories -->
     <div class="space-y-20">
       {docCategories.map((category, index) => {
-        const categoryId = category.title.toLowerCase().replace(/\s+/g, '-');
+        const categoryId = category.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
         return (
         <div class="animate-fadeInUp" style={`animation-delay: ${index * 0.1}s`} id={categoryId}>
           <!-- Category Header with Image -->
@@ -300,12 +301,16 @@ const faqs = [
                       </div>
                     </div>
                     
-                    <button class={`w-full mt-auto flex items-center justify-center gap-2 px-4 py-3 rounded-lg font-semibold text-white bg-linear-to-r ${category.color} hover:shadow-lg transition-all group-hover:scale-105`}>
-                      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
-                      </svg>
-                      <span>Download</span>
-                    </button>
+   <a                 
+  href="/NovaPeptide.pdf"
+  download="NovaPeptide.pdf"
+  class={`w-full mt-auto flex items-center justify-center gap-2 px-4 py-3 rounded-lg font-semibold text-white bg-linear-to-r ${category.color} hover:shadow-lg transition-all group-hover:scale-105`}
+>
+  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+  </svg>
+  <span>Download</span>
+</a>
                   </Card>
                 </ImageReveal>
               ))}
@@ -375,11 +380,11 @@ const faqs = [
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
             </div>
-            <h3 class="text-2xl font-bold text-gray-900 mb-3">Need Support?</h3>
+            <h3 class="text-2xl font-bold text-gray-900 mb-3">Have a Synthesis Question?</h3>
             <p class="text-gray-600 mb-6 leading-relaxed">
-              Our support team is available 24/7 to help with any questions or technical issues you may encounter.
+              Our peptide specialists are available to advise on sequence design, modification strategy, scale-up, and analytical requirements.
             </p>
-            <a href="/rfq" class="inline-flex items-center gap-2 text-blue-600 hover:text-blue-800 font-semibold group">
+            <a href="/contact" class="inline-flex items-center gap-2 text-blue-600 hover:text-blue-800 font-semibold group">
               Contact Support
               <svg class="w-4 h-4 -rotate-90 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
@@ -395,9 +400,9 @@ const faqs = [
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
               </svg>
             </div>
-            <h3 class="text-2xl font-bold text-gray-900 mb-3">Training Resources</h3>
+            <h3 class="text-2xl font-bold text-gray-900 mb-3">Synthesis Protocols & Videos</h3>
             <p class="text-gray-600 mb-6 leading-relaxed">
-              Access comprehensive video tutorials, webinars, and training materials to master our platform.
+              Access step-by-step video walkthroughs covering reconstitution, HPLC interpretation, and handling difficult sequences.
             </p>
             <a href="#" class="inline-flex items-center gap-2 text-blue-600 hover:text-blue-800 font-semibold group">
               View Training
@@ -415,9 +420,9 @@ const faqs = [
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" />
               </svg>
             </div>
-            <h3 class="text-2xl font-bold text-gray-900 mb-3">Stay Updated</h3>
+            <h3 class="text-2xl font-bold text-gray-900 mb-3">New Products & Updates</h3>
             <p class="text-gray-600 mb-6 leading-relaxed">
-              Subscribe to receive notifications about new documentation, updates, and important announcements.
+              Subscribe to receive alerts on new modification services, GMP capabilities, and updated analytical documentation.
             </p>
             <a href="#" class="inline-flex items-center gap-2 text-blue-600 hover:text-blue-800 font-semibold group">
               Subscribe

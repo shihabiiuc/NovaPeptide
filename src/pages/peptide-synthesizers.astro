@@ -1,0 +1,310 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Section from "../components/ui/Section.astro";
+
+import Button from "../components/ui/Button.astro";
+
+import { Image } from "astro:assets";
+import ImageReveal from "../components/react/ImageReveal";
+
+import focusXc from "@assets/large-Triton-front-1.webp";
+import focusXci from "@assets/Focus-XCi-front-1.webp";
+import model400 from "@assets/400-front-1.webp";
+import p4400 from "@assets/P4-400-front-2023-blue-bg.webp";
+import vantage from "@assets/Vantage-front-1.webp";
+import apex396 from "@assets/Apex.webp";
+import titan357 from "@assets/Titan-front-1.webp";
+import triton from "@assets/large-Triton-front-1.webp";
+
+import heroBgImg from "@assets/pexels-nishantaneja-11703173.jpg";
+import ctaBgImg from "@assets/pexels-delot-18471479.jpg";
+
+const peptideSynthesizers = [
+  {
+    image: focusXc,
+    title: "Focus XC",
+    description:
+      "Fully Automated Peptide Synthesizer Reduce research time and costs with software that predicts synthesis difficulty and provides the best protocol.",
+  },
+  {
+    image: focusXci,
+    title: "Focus XCi",
+    description:
+      "Automated Production Scale Peptide Synthesizer Prepare hundreds of grams of peptide using multiple reactors of different scales in a single synthesis.",
+  },
+  {
+    image: model400,
+    title: "Model 400",
+    description:
+      "Pilot-Production Scale Peptide Synthesizer Prepare pharmaceutical-grade peptides consistently and efficiently on pilot production scales at 5L, 10L, and 20L.",
+  },
+  {
+    image: p4400,
+    title: "P4-400",
+    description:
+      "Large Production Scale Peptide Synthesizer Prepare pharmaceutical-grade peptides consistently and efficiently on production scales at 25L, 50L, and up to 300L.",
+  },
+  {
+    image: vantage,
+    title: "Vantage",
+    description:
+      "Automated Peptide Synthesizer Make 96 different peptides simultaneously in synthesis scales ranging from 1 mg up to grams with heating capability.",
+  },
+  {
+    image: apex396,
+    title: "Apex 396",
+    description:
+      "Automated Multiple Peptide Synthesizer Make 96 different peptides simultaneously in synthesis scales ranging from 1 mg up to grams.",
+  },
+  {
+    image: titan357,
+    title: "Titan 357",
+    description:
+      "3-In-1 Automated Combinatorial Peptide Synthesizer Three automated peptide synthesizers in one for split and combine synthesis, 36 single synthesis, and large-scale synthesis up to 10 gram resin.",
+  },
+  {
+    image: triton,
+    title: "Triton",
+    description:
+      "Centrifugal Peptide Synthesizer Run 32 long peptide and short peptide syntheses simultaneously.",
+  },
+];
+---
+
+<BaseLayout title="Peptide Synthesizers - NovaPeptide">
+  <!-- Hero Section -->
+  <section
+    class="relative h-[70vh] min-h-[500px] flex items-center overflow-hidden"
+  >
+    <!-- Background Image with Overlay -->
+    <div class="absolute inset-0">
+      <Image
+        src={heroBgImg}
+        alt="Modern logistics and manufacturing capabilities"
+        class="w-full h-full object-cover"
+        width={2070}
+        height={1380}
+      />
+      <div
+        class="absolute inset-0 bg-linear-to-r from-slate-900/95 via-slate-900/80 to-slate-900/50"
+      >
+      </div>
+    </div>
+
+    <!-- Content -->
+    <div class="container mx-auto relative z-10 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-4xl mx-auto text-center">
+        <div
+          class="inline-flex items-center px-4 py-2 mb-6 bg-linear-to-r from-blue-600 to-teal-600 text-white text-sm font-semibold rounded-full shadow-lg"
+        >
+          <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+            <path
+              fill-rule="evenodd"
+              d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z"
+              clip-rule="evenodd"></path>
+          </svg>
+          Comprehensive Solutions
+        </div>
+
+        <h1
+          class="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight"
+        >
+          Peptide <span
+            class="text-transparent bg-clip-text bg-linear-to-r from-blue-400 via-teal-400 to-blue-400"
+          >
+            Synthesizers
+          </span>
+        </h1>
+
+        <p
+          class="text-xl md:text-2xl text-slate-200 mb-8 max-w-3xl mx-auto leading-relaxed"
+        >
+          Precision Peptide Synthesis for Advanced Scientific Research.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- peptideSynthesizers -->
+  <Section background="gray">
+    <div class="px-[15px] grid grid-cols-1 lg:grid-cols-4 gap-6">
+      {
+        peptideSynthesizers.map((item) => (
+          <div class="flex flex-col gap-3">
+            <img
+              src={item.image.src}
+              alt={item.title}
+              class="w-full object-cover"
+            />
+            <h3 class="text-lg font-semibold">{item.title}</h3>
+            <p class="text-sm text-gray-400">{item.description}</p>
+          </div>
+        ))
+      }
+    </div>
+  </Section>
+
+  <section class="py-16 px-4 max-w-7xl mx-auto space-y-12">
+    <!-- Intro -->
+    <div class="space-y-4">
+      <h2 class="text-3xl font-bold">Automated Peptide Synthesizers</h2>
+      <p class="text-gray-900 leading-relaxed">
+        Laboratory automated peptide synthesizers typically belong to one of two
+        categories: small scale, high throughput parallel and larger scale batch
+        synthesizers. Most small scale, high throughput parallel peptide
+        synthesizers can utilize at most one to two hundred milligrams of resin
+        in each reactor, but can process tens to hundreds of reactors
+        simultaneously. Many of these peptide synthesizers utilize X-Y robotics
+        equipped with syringe pumps to precisely deliver amino acid and reagent
+        solutions to individual reactors.
+      </p>
+      <p class="text-gray-900 leading-relaxed">
+        Batch peptide synthesizers utilize larger scale reactors, even up to 500
+        ml to 1000 ml, capable of handling up to a hundred grams of resin in one
+        reactor. These synthesizers typically utilize a series of valves and
+        manifolds to deliver amino acids, reagents and wash solvents to each
+        reactor. Simple peptide instruments may have only one or two reactors,
+        but more complex peptide instruments may have 6, 12, or even 24
+        reactors. Many of these synthesizers rely on calibrated flow rates to
+        deliver the appropriate volume of amino acid or reagent solution to the
+        reaction vessel. Some peptide machines, such as AAPPTec's Focus peptide
+        synthesizers, utilize measuring vessels to accurately measure out the
+        solution being delivered.
+      </p>
+      <p class="text-gray-900 leading-relaxed">
+        Filtering to separate the peptide-resin from excess reagent and
+        byproducts is an important process in solid phase peptide synthesis. In
+        most synthesizers, this is accomplished either by applying vacuum
+        beneath the reactor frit or by applying inert gas pressure to the
+        surface of the solution above the frit. For swifter filtration, some
+        peptide synthesizers use a combination of vacuum and gas pressure. Other
+        methodology for filtration has been applied in some commercial
+        synthesizers. The Triton synthesizer, from AAPPTec, utilizes
+        centrifugation to rapidly drain fluid from its reactors.
+      </p>
+      <p class="text-gray-900 leading-relaxed">
+        Some synthesizers provide UV-monitoring of Fmoc deprotection which can
+        be useful in preparing hydrophobic regions where peptide aggregation may
+        make reactions slow. Heating can greatly improve the yield and purity of
+        "difficult" peptides and many peptide synthesizers allow heating during
+        reactions. Microwave heating is successfully utilized on some single
+        channel synthesizers. On parallel synthesizers where several reactors
+        may require simultaneous heating, microwave heating has had limited
+        practical use. Conventional heating techniques are typically applied in
+        these cases.
+      </p>
+      <p class="text-gray-900 leading-relaxed">
+        Commercially available synthesizers incorporate a large variety of
+        designs and optional features. The selection of an instrument depends on
+        the requirements of its application. The scale, the number of peptides
+        to be made and the chemistry are all factors that must be considered.
+      </p>
+    </div>
+
+    <!-- Research to Production -->
+    <div class="space-y-4">
+      <h3 class="text-2xl font-semibold">Research to Production</h3>
+      <p class="text-gray-900 leading-relaxed">
+        AAPPTec manufactures automated synthesizers for every production scale
+        from research (a few milligrams) to pilot-plant and production
+        (multi-kilograms). Our latest peptide instruments include the Focus XC
+        line of fully automated peptide synthesizers with heating capability and
+        1, 2, 4, or 6 reactors. Triton, our latest centrifugal peptide
+        synthesizer, synthesizes up to 32 peptides simultaneously of different
+        lengths in small quantities for research. Our other peptide synthesizers
+        include the Apex 396 for high throughput synthesis of peptide libraries
+        in convenient 96 well titer plates, and the Titan 357, the first
+        split-combine combinatorial peptide synthesizer.
+      </p>
+    </div>
+
+    <!-- Producing Quality Peptides -->
+    <div class="space-y-4">
+      <h3 class="text-2xl font-semibold">Producing Quality Peptides</h3>
+      <p class="text-gray-900 leading-relaxed">
+        Automated solid phase peptide synthesizers from AAPPTec are versatile,
+        easy to use peptide instruments that produce high-quality peptides
+        economically. AAPPTec produces peptide instruments suitable for many
+        applications, including research scale, production scale, parallel and
+        combinatorial peptide library synthesis.
+      </p>
+    </div>
+
+    <!-- Peptide Synthesizers: Background -->
+    <div class="space-y-4">
+      <h3 class="text-2xl font-semibold">Peptide Synthesizers: Background</h3>
+      <p class="text-gray-900 leading-relaxed">
+        Laboratory peptide synthesizers typically belong to one of two
+        categories: small scale, high throughput parallel and larger scale batch
+        peptide synthesizers. Most small scale, high throughput parallel
+        synthesizers can utilize at most one to two hundred milligrams of resin
+        in each reactor, but can process tens to hundreds of reactors
+        simultaneously. Many of these synthesizers utilize X-Y robotics equipped
+        with syringe pumps to precisely deliver amino acid and reagent solutions
+        to individual reactors.
+      </p>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="relative py-32 overflow-hidden">
+    <!-- Background Image -->
+    <div class="absolute inset-0">
+      <Image
+        src={ctaBgImg}
+        alt="Modern warehouse operations"
+        class="w-full h-full object-cover"
+        width={2070}
+        height={1380}
+      />
+      <div
+        class="absolute inset-0 bg-linear-to-r from-blue-900/95 to-teal-900/95"
+      >
+      </div>
+    </div>
+
+    <!-- Content -->
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="max-w-4xl mx-auto text-center text-white">
+        <div
+          class="inline-block px-4 py-2 mb-6 bg-white/10 backdrop-blur-sm text-white text-sm font-semibold rounded-full"
+        >
+          Get Started Today
+        </div>
+        <h2
+          class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight"
+        >
+          Looking for a Reliable Peptide Synthesis <span
+            class="text-transparent bg-clip-text bg-linear-to-r from-blue-400 to-teal-400"
+            >Partner</span
+          >?
+        </h2>
+        <p
+          class="text-xl md:text-2xl text-slate-200 mb-12 max-w-2xl mx-auto leading-relaxed"
+        >
+          Whether you need custom peptide synthesis, high-purity research
+          peptides, or expert guidance, our team is ready to support your
+          scientific goals with precision, quality, and dependable service.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-6 justify-center">
+          <Button
+            href="/rfq"
+            size="lg"
+            class="bg-blue-600! hover:bg-blue-700! text-white! shadow-2xl!"
+          >
+            Request a Quote
+          </Button>
+          <Button
+            href="/documentation"
+            size="lg"
+            variant="outline"
+            class="border-2! border-white! text-white! hover:bg-white/10! shadow-2xl!"
+          >
+            View Documentation
+          </Button>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
